@@ -293,7 +293,14 @@
     transform:rotate(2.2deg);
     filter:drop-shadow(6px 9px 0 rgba(67,40,107,.16));
   }
-  .char-sticker svg{display:block;width:100%;height:auto}
+  .char-sticker img{
+    display:block;width:100%;height:auto;
+    background:#fff;
+    border:3px solid var(--plum);
+    border-radius:44px 52px 46px 56px/52px 44px 56px 46px;
+    padding:12px;
+    box-sizing:border-box;
+  }
   .tape{
     position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-4deg);
     width:128px;height:34px;z-index:2;
@@ -567,103 +574,7 @@
       <div class="char-wrap">
         <div class="tape" aria-hidden="true"></div>
         <div class="char-sticker">
-          <!-- Personagem novo (fiel ao desenho do Christian, estilo adesivo/journal do site).
-               Substituir o <svg> atual dentro de .char-sticker por este. Nada mais muda:
-               .tape, .char-note "esse sou eu! ✦", tamanho e posição permanecem. -->
-          <svg viewBox="0 0 320 340" role="img" aria-label="Desenho do Christian: cabelo ondulado escuro e volumoso, óculos quadrados, máscara preta, fone over-ear no pescoço e camiseta simples">
-            <defs>
-              <clipPath id="blobClip">
-                <path d="M160 14 C232 10 296 58 304 140 C311 214 282 292 214 320 C150 346 62 334 30 272 C2 218 8 128 44 76 C72 36 112 17 160 14 Z"/>
-              </clipPath>
-            </defs>
-            <!-- fundo do adesivo -->
-            <path d="M160 14 C232 10 296 58 304 140 C311 214 282 292 214 320 C150 346 62 334 30 272 C2 218 8 128 44 76 C72 36 112 17 160 14 Z"
-                  fill="#e6def7" stroke="#ffffff" stroke-width="13"/>
-            <!-- pontinhos do papel dentro do adesivo -->
-            <g fill="#c9b8f0" opacity=".65">
-              <circle cx="58" cy="86" r="3"/><circle cx="88" cy="62" r="3"/><circle cx="244" cy="66" r="3"/>
-              <circle cx="272" cy="104" r="3"/><circle cx="48" cy="150" r="3"/><circle cx="278" cy="196" r="3"/>
-              <circle cx="66" cy="252" r="3"/><circle cx="256" cy="262" r="3"/>
-            </g>
-            <g clip-path="url(#blobClip)">
-              <!-- camiseta: corpo claro, mangas escuras -->
-              <path d="M52 348 C60 288 102 258 160 258 C218 258 260 288 268 348 Z"
-                    fill="#fbf8ff" stroke="#43286b" stroke-width="4.5" stroke-linejoin="round"/>
-              <path d="M52 348 C58 300 78 272 108 262 C96 292 92 320 94 348 Z"
-                    fill="#3a2a52" stroke="#43286b" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M268 348 C262 300 242 272 212 262 C224 292 228 320 226 348 Z"
-                    fill="#3a2a52" stroke="#43286b" stroke-width="4" stroke-linejoin="round"/>
-              <!-- gola com filete (vermelho do desenho, adaptado pra paleta roxa) -->
-              <path d="M128 260 C140 278 180 278 192 260 L192 273 C180 289 140 289 128 273 Z"
-                    fill="#b23a5e" stroke="#43286b" stroke-width="4" stroke-linejoin="round"/>
-              <!-- arco do fone atrás do pescoço -->
-              <path d="M108 270 C108 234 132 218 160 218 C188 218 212 234 212 270"
-                    fill="none" stroke="#241a33" stroke-width="12" stroke-linecap="round"/>
-              <!-- pescoço -->
-              <path d="M143 196 h34 v42 c0 12 -34 12 -34 0 Z" fill="#eda978" stroke="#43286b" stroke-width="4"/>
-              <!-- orelhas -->
-              <circle cx="97" cy="162" r="14" fill="#f4c08d" stroke="#43286b" stroke-width="4"/>
-              <circle cx="223" cy="162" r="14" fill="#f4c08d" stroke="#43286b" stroke-width="4"/>
-              <!-- rosto -->
-              <ellipse cx="160" cy="152" rx="63" ry="70" fill="#f4c08d" stroke="#43286b" stroke-width="4.5"/>
-              <!-- cabelo ondulado, escuro e volumoso (sem mecha) -->
-              <path d="M88 202
-                       C68 162 70 100 98 64
-                       C120 36 142 28 160 28
-                       C178 28 200 36 222 64
-                       C250 100 252 162 232 202
-                       C228 218 210 216 206 197
-                       C203 178 210 152 200 132
-                       C192 113 174 124 164 107
-                       C156 95 146 110 136 99
-                       C122 87 110 108 114 132
-                       C116 154 118 178 114 197
-                       C110 216 92 218 88 202 Z"
-                    fill="#2b2138" stroke="#43286b" stroke-width="4.5" stroke-linejoin="round"/>
-              <!-- brilhos das ondas -->
-              <path d="M104 86 C118 60 140 46 162 44" fill="none" stroke="#57497a" stroke-width="5" stroke-linecap="round"/>
-              <path d="M196 56 C214 68 227 92 229 118" fill="none" stroke="#57497a" stroke-width="5" stroke-linecap="round"/>
-              <path d="M90 138 C88 162 92 184 99 197" fill="none" stroke="#57497a" stroke-width="5" stroke-linecap="round"/>
-              <!-- sobrancelhas -->
-              <path d="M104 126 q13 -7 26 -2" fill="none" stroke="#2b2138" stroke-width="4.5" stroke-linecap="round"/>
-              <path d="M190 124 q13 -5 26 2" fill="none" stroke="#2b2138" stroke-width="4.5" stroke-linecap="round"/>
-              <!-- óculos quadrados pretos -->
-              <g fill="rgba(255,255,255,.14)" stroke="#1c1429" stroke-width="6.5">
-                <rect x="88" y="130" width="60" height="48" rx="10"/>
-                <rect x="172" y="130" width="60" height="48" rx="10"/>
-              </g>
-              <path d="M148 142 q12 -7 24 0" fill="none" stroke="#1c1429" stroke-width="6.5" stroke-linecap="round"/>
-              <path d="M88 140 L97 138 M232 140 L223 138" stroke="#1c1429" stroke-width="6.5" stroke-linecap="round"/>
-              <!-- olhos -->
-              <ellipse cx="118" cy="154" rx="8" ry="11" fill="#241a33"/>
-              <ellipse cx="202" cy="154" rx="8" ry="11" fill="#241a33"/>
-              <circle cx="121" cy="150" r="2.4" fill="#fff"/>
-              <circle cx="205" cy="150" r="2.4" fill="#fff"/>
-              <!-- alças da máscara nas orelhas -->
-              <path d="M103 184 C92 180 89 169 96 160" fill="none" stroke="#241f2e" stroke-width="4" stroke-linecap="round"/>
-              <path d="M217 184 C228 180 231 169 224 160" fill="none" stroke="#241f2e" stroke-width="4" stroke-linecap="round"/>
-              <!-- máscara preta cobrindo nariz e boca -->
-              <path d="M102 177 C126 166 194 166 218 177 C220 205 204 229 160 233 C116 229 100 205 102 177 Z"
-                    fill="#241f2e" stroke="#171221" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M116 195 C140 189 180 189 204 195" fill="none" stroke="#3d3550" stroke-width="3.5" stroke-linecap="round"/>
-              <path d="M122 211 C144 205 176 205 198 211" fill="none" stroke="#3d3550" stroke-width="3.5" stroke-linecap="round"/>
-              <!-- conchas do fone over-ear no peito -->
-              <g stroke="#1c1429" stroke-width="4">
-                <ellipse cx="104" cy="294" rx="26" ry="34" transform="rotate(12 104 294)" fill="#2e2440"/>
-                <ellipse cx="216" cy="294" rx="26" ry="34" transform="rotate(-12 216 294)" fill="#2e2440"/>
-              </g>
-              <ellipse cx="104" cy="294" rx="15" ry="22" transform="rotate(12 104 294)" fill="#453a5e"/>
-              <ellipse cx="216" cy="294" rx="15" ry="22" transform="rotate(-12 216 294)" fill="#453a5e"/>
-            </g>
-            <!-- enfeites -->
-            <path d="M52 52 l3.4 7.4 8.1 1 -5.9 5.6 1.5 8 -7.1 -3.9 -7.1 3.9 1.5 -8 -5.9 -5.6 8.1 -1 Z"
-                  fill="#f6cf5c" stroke="#43286b" stroke-width="3" stroke-linejoin="round"/>
-            <g fill="#7c5cbf">
-              <ellipse cx="268" cy="66" rx="8" ry="6" transform="rotate(-18 268 66)"/>
-              <rect x="273" y="34" width="4.5" height="30" rx="2"/>
-              <path d="M273 34 q14 2 13 14 q-6 -8 -13 -8 Z"/>
-            </g>
-          </svg>
+          <img src="avatar.png" width="628" height="640" alt="Avatar desenhado pelo Christian: cabelo roxo ondulado, óculos redondos, máscara escura, fone over-ear roxo no pescoço e camiseta branca com mangas escuras">
         </div>
         <div class="char-note">esse sou eu! ✦</div>
       </div>
